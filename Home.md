@@ -1,6 +1,6 @@
 ### COLOR GAME:
 
-O jogo consiste numa sequencia de cores dividida em leveis, sendo cores repetidas ou não em sua sequência. 
+O jogo consiste numa sequencia de cores dividida em leveis, sendo cores repetidas ou não em sua sequência.<br />
 Onde as cores do jogo são (BLUE, RED, GREEN e YELLOW). O Jogador passa a cada nível de dificuldade executando a sequencia do level anterior MAIS o do level atual e assim prosseguindo...<br /> 
 Exemplo: <br /> 
 Level 01 -> Uma cor randon <br />
